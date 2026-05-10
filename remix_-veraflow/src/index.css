@@ -1,0 +1,65 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Outfit:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,700;0,900;1,700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Outfit", sans-serif;
+  --font-serif: "Playfair Display", serif;
+  
+  --color-brand-deep: #072E27;
+  --color-brand-green: #04BF68;
+  --color-brand-trust: #11593F;
+  --color-brand-soft: #F9FBFA;
+  --color-alert-orange: #F27D26;
+}
+
+@layer base {
+  body {
+    @apply bg-white text-[#072E27] font-sans antialiased selection:bg-brand-green selection:text-white;
+  }
+}
+
+/* Custom Utilities */
+.glass {
+  @apply bg-white/80 backdrop-blur-xl border border-white/20 shadow-xl;
+}
+
+.card-shadow {
+  @apply shadow-[0_8px_30px_rgb(0,0,0,0.04)];
+}
+
+.editorial-card {
+  @apply bg-white border border-[#11593F]/5 rounded-[40px] shadow-sm transition-all duration-500 hover:shadow-2xl hover:shadow-brand-green/5;
+}
+
+.editorial-title {
+  @apply font-black tracking-tighter leading-[1] text-balance;
+}
+
+.input-pill {
+  @apply bg-white border border-[#11593F]/10 rounded-2xl px-4 py-3 text-sm focus:outline-none focus:ring-4 focus:ring-[#04BF68]/5 transition-all;
+}
+
+.secondary-pill {
+  @apply bg-[#F9FBFA] border border-[#11593F]/10 rounded-[32px] p-8;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+/* Smooth Scroll */
+html {
+  scroll-behavior: smooth;
+}
+
+/* Custom Selection */
+::selection {
+  background: #04BF68;
+  color: white;
+}
