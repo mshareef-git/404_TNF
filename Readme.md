@@ -28,5 +28,3 @@ Every existing solution waits for users to come to it.
 
 A WhatsApp number users forward health claims to.  
 Within 10 seconds they get back: **TRUE / FALSE / UNVERIFIED** — in simple language, with the source, and a card they can forward back.
-
-```
